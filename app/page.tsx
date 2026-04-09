@@ -14,8 +14,11 @@ export default function Home() {
             <a href="#experience" className="text-sm text-neutral-300 transition hover:text-white">
               Experience
             </a>
-            <a href="#focus" className="text-sm text-neutral-300 transition hover:text-white">
-              Focus
+            <a href="#expertise" className="text-sm text-neutral-300 transition hover:text-white">
+              Expertise
+            </a>
+            <a href="#credentials" className="text-sm text-neutral-300 transition hover:text-white">
+              Credentials
             </a>
             <a href="#contact" className="text-sm text-neutral-300 transition hover:text-white">
               Contact
@@ -28,16 +31,18 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-6 py-24 sm:px-8 lg:px-12 lg:py-32">
           <div className="max-w-4xl">
             <p className="mb-6 text-sm font-medium uppercase tracking-[0.25em] text-neutral-400">
-              AI • Cloud • Startups
+              Customer Success • Cloud • AI
             </p>
 
             <h1 className="text-5xl font-semibold tracking-tight text-white sm:text-6xl lg:text-7xl">
-              Helping startups scale with AI, Azure, and strong execution
+              Customer Success leader driving adoption, retention, and growth across
+              cloud and SaaS accounts
             </h1>
 
-            <p className="mt-8 max-w-2xl text-lg leading-8 text-neutral-300 sm:text-xl">
-              I work with high-growth startups on cloud architecture, AI adoption,
-              commercialization, and the practical decisions required to scale.
+            <p className="mt-8 max-w-3xl text-lg leading-8 text-neutral-300 sm:text-xl">
+              I help Mid-Market and Enterprise customers realize business value from
+              complex technology platforms through strategic account management,
+              executive engagement, technical guidance, and proactive risk mitigation.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">
@@ -49,7 +54,7 @@ export default function Home() {
               </a>
 
               <a
-                href="https://www.linkedin.com"
+                href="https://www.linkedin.com/in/matt-nall/"
                 target="_blank"
                 rel="noreferrer"
                 className="rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white transition hover:bg-white/5"
@@ -68,16 +73,19 @@ export default function Home() {
               About
             </p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-              I work at the intersection of startups, AI infrastructure, and growth
+              I build strong customer relationships that translate technical value into
+              business outcomes
             </h2>
             <p className="mt-6 max-w-2xl text-base leading-8 text-neutral-300">
-              My work centers on helping ambitious startups make better technical
-              and commercial decisions as they build with modern AI and cloud platforms.
+              My background spans technical customer success, enterprise support, and
+              cloud adoption. I work closely with customer stakeholders to create clear
+              success plans, improve product adoption, reduce risk, and uncover growth
+              opportunities across complex accounts.
             </p>
             <p className="mt-4 max-w-2xl text-base leading-8 text-neutral-300">
-              I care about practical execution: clear architecture, strong customer
-              outcomes, efficient scaling, and helping teams move from experimentation
-              to real adoption.
+              I bring a blend of commercial awareness and technical fluency, allowing me
+              to partner effectively with executives, product teams, engineers, and end
+              users while keeping the focus on measurable customer outcomes.
             </p>
           </div>
 
@@ -86,10 +94,10 @@ export default function Home() {
               Snapshot
             </p>
             <ul className="mt-6 space-y-4 text-sm leading-7 text-neutral-300">
-              <li>Based in the startup and cloud ecosystem</li>
-              <li>Focused on AI adoption, Azure, and go-to-market alignment</li>
-              <li>Interested in infrastructure, product strategy, and customer success</li>
-              <li>Building a simple home on the web for my work and ideas</li>
+              <li>Technical Customer Success Manager supporting cloud and AI accounts</li>
+              <li>Experience owning strategic customer relationships and account health</li>
+              <li>Strong background in QBRs, adoption strategy, and executive communication</li>
+              <li>Enterprise SaaS support experience across large-scale environments and integrations</li>
             </ul>
           </div>
         </div>
@@ -102,7 +110,7 @@ export default function Home() {
               Experience
             </p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-              Work centered on startup execution and cloud adoption
+              Customer-facing experience across cloud, AI, and enterprise SaaS
             </h2>
           </div>
 
@@ -111,17 +119,58 @@ export default function Home() {
               <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                 <div>
                   <h3 className="text-xl font-semibold text-white">
-                    Startup Advisor / Customer Success
+                    Technical Customer Success Manager, Senior Analyst
                   </h3>
                   <p className="mt-2 text-sm text-neutral-400">
-                    Microsoft Azure ecosystem
+                    Accenture on Microsoft Account • December 2022 – Present
                   </p>
                 </div>
-                <p className="text-sm text-neutral-400">Current</p>
               </div>
               <p className="mt-6 max-w-3xl text-sm leading-7 text-neutral-300">
-                Supporting startups on AI and cloud adoption, infrastructure strategy,
-                Azure benefits, scaling decisions, and practical execution across fast-moving teams.
+                Manage a book of business of cloud and AI customers, partnering with
+                stakeholders to drive platform adoption, long-term account growth, and
+                measurable business value.
+              </p>
+              <ul className="mt-6 space-y-3 text-sm leading-7 text-neutral-300">
+                <li>
+                  Build and execute success plans aligned to customer business objectives
+                </li>
+                <li>
+                  Consistently drive 150–200% attainment of cloud consumption targets
+                </li>
+                <li>
+                  Lead QBRs and executive reviews that connect usage, ROI, and adoption
+                  to customer priorities
+                </li>
+                <li>
+                  Serve as a trusted advisor on cloud architecture and AI workloads from
+                  deployment through production scale
+                </li>
+                <li>
+                  Partner with Sales, Engineering, and Product to remove blockers and
+                  identify expansion opportunities
+                </li>
+                <li>
+                  Own account health and risk management, proactively addressing churn signals
+                </li>
+              </ul>
+            </div>
+
+            <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                <div>
+                  <h3 className="text-xl font-semibold text-white">
+                    Senior Technical Application Support Engineer
+                  </h3>
+                  <p className="mt-2 text-sm text-neutral-400">
+                    OneTrust • November 2022 – December 2022
+                  </p>
+                </div>
+              </div>
+              <p className="mt-6 max-w-3xl text-sm leading-7 text-neutral-300">
+                Supported enterprise customers on a leading SaaS platform, helping resolve
+                complex technical issues and improve customer experience across large-scale
+                environments.
               </p>
             </div>
 
@@ -129,57 +178,93 @@ export default function Home() {
               <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                 <div>
                   <h3 className="text-xl font-semibold text-white">
-                    Technical and commercial advisor
+                    Technical Application Support Engineer
                   </h3>
                   <p className="mt-2 text-sm text-neutral-400">
-                    Startups, AI, and growth-oriented organizations
+                    OneTrust • November 2020 – November 2022
                   </p>
                 </div>
-                <p className="text-sm text-neutral-400">Ongoing focus</p>
               </div>
               <p className="mt-6 max-w-3xl text-sm leading-7 text-neutral-300">
-                Bridging technical conversations with business outcomes, especially
-                where AI infrastructure, product adoption, and commercialization intersect.
+                Worked directly with enterprise customers on platform configuration,
+                integrations, escalations, documentation, and enablement. Partnered with
+                Product and Engineering to resolve critical issues, improve workflows, and
+                strengthen long-term platform adoption.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="focus" className="border-b border-white/10">
+      <section id="expertise" className="border-b border-white/10">
         <div className="mx-auto max-w-6xl px-6 py-20 sm:px-8 lg:px-12">
           <div className="max-w-2xl">
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-neutral-400">
-              Focus
+              Expertise
             </p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-              A few areas I spend the most time on
+              Core strengths for Mid-Market and Enterprise Customer Success
             </h2>
           </div>
 
           <div className="mt-12 grid gap-8 lg:grid-cols-3">
             <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-              <h3 className="text-xl font-semibold text-white">AI adoption</h3>
+              <h3 className="text-xl font-semibold text-white">Account Management</h3>
               <p className="mt-4 text-sm leading-7 text-neutral-300">
-                Helping teams evaluate models, define use cases, and move from
-                experimentation to meaningful production value.
+                Book of business ownership, success planning, adoption strategy, renewal
+                support, risk management, and expansion identification.
               </p>
             </div>
 
             <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-              <h3 className="text-xl font-semibold text-white">Cloud architecture</h3>
+              <h3 className="text-xl font-semibold text-white">Executive Engagement</h3>
               <p className="mt-4 text-sm leading-7 text-neutral-300">
-                Supporting infrastructure decisions around scale, reliability,
-                performance, and the realities of growing technical teams.
+                QBR leadership, strategic reviews, stakeholder alignment, and value
+                storytelling grounded in usage, ROI, and business objectives.
               </p>
             </div>
 
             <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-              <h3 className="text-xl font-semibold text-white">Startup execution</h3>
+              <h3 className="text-xl font-semibold text-white">Technical Fluency</h3>
               <p className="mt-4 text-sm leading-7 text-neutral-300">
-                Working across technical, product, and go-to-market conversations
-                to help startups stay focused and move faster.
+                Cloud architecture guidance, AI workloads, API integrations, SaaS
+                platforms, analytics, and cross-functional collaboration with technical teams.
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="credentials" className="border-b border-white/10">
+        <div className="mx-auto max-w-6xl px-6 py-20 sm:px-8 lg:px-12">
+          <div className="max-w-2xl">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-neutral-400">
+              Credentials
+            </p>
+            <h2 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+              Certifications and technical foundation
+            </h2>
+          </div>
+
+          <div className="mt-12 grid gap-8 lg:grid-cols-2">
+            <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+              <h3 className="text-xl font-semibold text-white">Microsoft Certifications</h3>
+              <ul className="mt-6 space-y-3 text-sm leading-7 text-neutral-300">
+                <li>Azure AI Engineer Associate (AI-102)</li>
+                <li>Azure Administrator Associate (AZ-104)</li>
+                <li>Azure Fundamentals (AZ-900)</li>
+                <li>Azure AI Fundamentals (AI-900)</li>
+              </ul>
+            </div>
+
+            <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+              <h3 className="text-xl font-semibold text-white">Additional Expertise</h3>
+              <ul className="mt-6 space-y-3 text-sm leading-7 text-neutral-300">
+                <li>IAPP Certified Information Privacy Professional (CIPP/E)</li>
+                <li>IAPP Certified Information Privacy Manager (CIPM)</li>
+                <li>Azure OpenAI Service, SaaS Platforms, API Integrations</li>
+                <li>Power BI, Salesforce, Dynamics 365, Customer Usage Analytics</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -195,13 +280,13 @@ export default function Home() {
               Let’s connect
             </h2>
             <p className="mt-4 max-w-2xl text-base leading-8 text-neutral-300">
-              I’m interested in conversations around startups, AI infrastructure,
-              cloud adoption, and thoughtful execution.
+              I’m especially interested in Customer Success opportunities focused on
+              Mid-Market and Enterprise customers across SaaS, cloud, and AI platforms.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
               <a
-                href="mattnall96@gmail.com"
+                href="mailto:mn@matt-nall.com"
                 className="rounded-full bg-white px-6 py-3 text-sm font-medium text-neutral-950 transition hover:opacity-90"
               >
                 Email me
