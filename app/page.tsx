@@ -31,19 +31,39 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-6 py-24 sm:px-8 lg:px-12 lg:py-32">
           <div className="max-w-4xl">
             <p className="mb-6 text-sm font-medium uppercase tracking-[0.25em] text-neutral-400">
-              Customer Success • Cloud • AI
+              SaaS Implementation • Privacy • Cloud & AI
             </p>
 
             <h1 className="text-5xl font-semibold tracking-tight text-white sm:text-6xl lg:text-7xl">
-              Customer Success leader driving adoption, retention, and growth across
-              cloud and SaaS accounts
+              I turn complex SaaS platforms into working customer solutions, from
+              kick-off to <span className="whitespace-nowrap">go-live</span>
             </h1>
 
             <p className="mt-8 max-w-3xl text-lg leading-8 text-neutral-300 sm:text-xl">
-              I help Mid-Market and Enterprise customers realize business value from
-              complex technology platforms through strategic account management,
-              executive engagement, technical guidance, and proactive risk mitigation.
+              Privacy-certified technical consultant (CIPP/E, CIPM) with two years
+              hands-on with the OneTrust platform and deep Azure cloud and AI
+              experience. I gather requirements, configure and integrate, resolve
+              escalations, and keep customers adopting long after launch.
             </p>
+
+            <dl className="mt-12 grid max-w-3xl grid-cols-2 gap-6 border-t border-white/10 pt-8 sm:grid-cols-4">
+              <div>
+                <dt className="text-xs uppercase tracking-[0.15em] text-neutral-500">OneTrust platform</dt>
+                <dd className="mt-2 text-2xl font-semibold text-white">2 years</dd>
+              </div>
+              <div>
+                <dt className="text-xs uppercase tracking-[0.15em] text-neutral-500">IAPP certified</dt>
+                <dd className="mt-2 text-2xl font-semibold text-white">CIPP/E · CIPM</dd>
+              </div>
+              <div>
+                <dt className="text-xs uppercase tracking-[0.15em] text-neutral-500">Azure certifications</dt>
+                <dd className="mt-2 text-2xl font-semibold text-white">4</dd>
+              </div>
+              <div>
+                <dt className="text-xs uppercase tracking-[0.15em] text-neutral-500">Cloud consumption targets</dt>
+                <dd className="mt-2 text-2xl font-semibold text-white">150–200%</dd>
+              </div>
+            </dl>
 
             <div className="mt-10 flex flex-wrap gap-4">
               <a
@@ -73,19 +93,21 @@ export default function Home() {
               About
             </p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-              I build strong customer relationships that translate technical value into
-              business outcomes
+              I bridge the gap between what customers need and what the platform
+              delivers
             </h2>
             <p className="mt-6 max-w-2xl text-base leading-8 text-neutral-300">
-              My background spans technical customer success, enterprise support, and
-              cloud adoption. I work closely with customer stakeholders to create clear
-              success plans, improve product adoption, reduce risk, and uncover growth
-              opportunities across complex accounts.
+              My background spans OneTrust platform support, technical customer
+              success, and cloud and AI adoption. I work with customer stakeholders
+              from discovery through deployment: translating business and regulatory
+              requirements into configuration, owning technical escalations, and
+              keeping timelines, scope, and risks visible.
             </p>
             <p className="mt-4 max-w-2xl text-base leading-8 text-neutral-300">
-              I bring a blend of commercial awareness and technical fluency, allowing me
-              to partner effectively with executives, product teams, engineers, and end
-              users while keeping the focus on measurable customer outcomes.
+              My privacy certifications mean I can advise on program best practice,
+              not just the tooling. I explain complex technical concepts clearly to
+              any audience and act as the customer’s advocate with Product and
+              Engineering.
             </p>
           </div>
 
@@ -94,10 +116,10 @@ export default function Home() {
               Snapshot
             </p>
             <ul className="mt-6 space-y-4 text-sm leading-7 text-neutral-300">
-              <li>Technical Customer Success Manager supporting cloud and AI accounts</li>
-              <li>Experience owning strategic customer relationships and account health</li>
-              <li>Strong background in QBRs, adoption strategy, and executive communication</li>
-              <li>Enterprise SaaS support experience across large-scale environments and integrations</li>
+              <li>Two years hands-on with the OneTrust platform: configuration, integrations, and escalations</li>
+              <li>IAPP Certified Information Privacy Professional (CIPP/E) and Manager (CIPM)</li>
+              <li>Azure AI Engineer and Administrator certified, with API and cloud architecture fluency</li>
+              <li>Customer advocate who partners with Sales, Product, and Engineering</li>
             </ul>
           </div>
         </div>
@@ -110,7 +132,7 @@ export default function Home() {
               Experience
             </p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-              Customer-facing experience across cloud, AI, and enterprise SaaS
+              Technical, customer-facing experience across SaaS, privacy, and cloud
             </h2>
           </div>
 
@@ -127,31 +149,32 @@ export default function Home() {
                 </div>
               </div>
               <p className="mt-6 max-w-3xl text-sm leading-7 text-neutral-300">
-                Manage a book of business of cloud and AI customers, partnering with
-                stakeholders to drive platform adoption, long-term account growth, and
-                measurable business value.
+                Technical advisor to a book of cloud and AI customers, guiding them from
+                deployment through production scale and partnering with engineering and
+                product teams to deliver measurable business value.
               </p>
               <ul className="mt-6 space-y-3 text-sm leading-7 text-neutral-300">
                 <li>
-                  Build and execute success plans aligned to customer business objectives
+                  Advise customers on cloud architecture and AI workloads from deployment
+                  through production scale
+                </li>
+                <li>
+                  Build and execute success plans that turn business objectives into
+                  technical milestones
+                </li>
+                <li>
+                  Monitor usage and adoption, and present findings in QBRs and executive
+                  reviews tied to ROI and customer priorities
+                </li>
+                <li>
+                  Proactively identify and communicate risks to timelines, adoption, and
+                  account health
+                </li>
+                <li>
+                  Partner with Sales, Engineering, and Product to remove technical blockers
                 </li>
                 <li>
                   Consistently drive 150–200% attainment of cloud consumption targets
-                </li>
-                <li>
-                  Lead QBRs and executive reviews that connect usage, ROI, and adoption
-                  to customer priorities
-                </li>
-                <li>
-                  Serve as a trusted advisor on cloud architecture and AI workloads from
-                  deployment through production scale
-                </li>
-                <li>
-                  Partner with Sales, Engineering, and Product to remove blockers and
-                  identify expansion opportunities
-                </li>
-                <li>
-                  Own account health and risk management, proactively addressing churn signals
                 </li>
               </ul>
             </div>
@@ -168,9 +191,9 @@ export default function Home() {
                 </div>
               </div>
               <p className="mt-6 max-w-3xl text-sm leading-7 text-neutral-300">
-                Supported enterprise customers on a leading SaaS platform, helping resolve
-                complex technical issues and improve customer experience across large-scale
-                environments.
+                Senior technical point of contact for enterprise customers on the OneTrust
+                platform, resolving complex technical issues and improving customer
+                experience across large-scale environments.
               </p>
             </div>
 
@@ -186,11 +209,18 @@ export default function Home() {
                 </div>
               </div>
               <p className="mt-6 max-w-3xl text-sm leading-7 text-neutral-300">
-                Worked directly with enterprise customers on platform configuration,
-                integrations, escalations, documentation, and enablement. Partnered with
-                Product and Engineering to resolve critical issues, improve workflows, and
-                strengthen long-term platform adoption.
+                Worked directly with enterprise customers across the OneTrust platform,
+                from configuration questions to critical escalations.
               </p>
+              <ul className="mt-6 space-y-3 text-sm leading-7 text-neutral-300">
+                <li>Supported platform configuration and integrations for enterprise customers</li>
+                <li>Triaged, prioritized, and drove resolution of escalated technical issues</li>
+                <li>
+                  Partnered with Product and Engineering to resolve critical issues and
+                  improve workflows
+                </li>
+                <li>Wrote documentation and delivered enablement to strengthen long-term adoption</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -203,32 +233,50 @@ export default function Home() {
               Expertise
             </p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-              Core strengths for Mid-Market and Enterprise Customer Success
+              What I bring to a technical implementation
             </h2>
           </div>
 
-          <div className="mt-12 grid gap-8 lg:grid-cols-3">
+          <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-              <h3 className="text-xl font-semibold text-white">Account Management</h3>
+              <h3 className="text-xl font-semibold text-white">Implementation Delivery</h3>
               <p className="mt-4 text-sm leading-7 text-neutral-300">
-                Book of business ownership, success planning, adoption strategy, renewal
-                support, risk management, and expansion identification.
+                Requirements gathering, platform configuration, documentation, and managing timelines, scope, and risks from kick-off through go-live.
               </p>
             </div>
 
             <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-              <h3 className="text-xl font-semibold text-white">Executive Engagement</h3>
+              <h3 className="text-xl font-semibold text-white">Technical Troubleshooting</h3>
               <p className="mt-4 text-sm leading-7 text-neutral-300">
-                QBR leadership, strategic reviews, stakeholder alignment, and value
-                storytelling grounded in usage, ROI, and business objectives.
+                Escalation triage, API integrations, SaaS architecture, and root-cause work alongside engineering teams.
               </p>
             </div>
 
             <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-              <h3 className="text-xl font-semibold text-white">Technical Fluency</h3>
+              <h3 className="text-xl font-semibold text-white">Privacy & Regulatory</h3>
               <p className="mt-4 text-sm leading-7 text-neutral-300">
-                Cloud architecture guidance, AI workloads, API integrations, SaaS
-                platforms, analytics, and cross-functional collaboration with technical teams.
+                CIPP/E and CIPM certified. I advise on privacy program best practice, not just platform settings.
+              </p>
+            </div>
+
+            <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+              <h3 className="text-xl font-semibold text-white">Cloud & AI</h3>
+              <p className="mt-4 text-sm leading-7 text-neutral-300">
+                Azure architecture, Azure OpenAI Service, and AI workloads from deployment through production scale.
+              </p>
+            </div>
+
+            <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+              <h3 className="text-xl font-semibold text-white">Consultative Communication</h3>
+              <p className="mt-4 text-sm leading-7 text-neutral-300">
+                Discovery sessions, project presentations, and QBRs, with technical concepts explained for any audience.
+              </p>
+            </div>
+
+            <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+              <h3 className="text-xl font-semibold text-white">Customer Advocacy</h3>
+              <p className="mt-4 text-sm leading-7 text-neutral-300">
+                Representing customer needs to Product and Engineering, and partnering across Sales, Support, and Customer Success.
               </p>
             </div>
           </div>
@@ -242,13 +290,21 @@ export default function Home() {
               Credentials
             </p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-              Certifications and technical foundation
+              Privacy, cloud, and platform credentials
             </h2>
           </div>
 
-          <div className="mt-12 grid gap-8 lg:grid-cols-2">
+          <div className="mt-12 grid gap-8 lg:grid-cols-3">
             <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-              <h3 className="text-xl font-semibold text-white">Microsoft Certifications</h3>
+              <h3 className="text-xl font-semibold text-white">Privacy (IAPP)</h3>
+              <ul className="mt-6 space-y-3 text-sm leading-7 text-neutral-300">
+                <li>Certified Information Privacy Professional/Europe (CIPP/E)</li>
+                <li>Certified Information Privacy Manager (CIPM)</li>
+              </ul>
+            </div>
+
+            <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+              <h3 className="text-xl font-semibold text-white">Microsoft Azure</h3>
               <ul className="mt-6 space-y-3 text-sm leading-7 text-neutral-300">
                 <li>Azure AI Engineer Associate (AI-102)</li>
                 <li>Azure Administrator Associate (AZ-104)</li>
@@ -258,12 +314,12 @@ export default function Home() {
             </div>
 
             <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-              <h3 className="text-xl font-semibold text-white">Additional Expertise</h3>
+              <h3 className="text-xl font-semibold text-white">Platforms & Tools</h3>
               <ul className="mt-6 space-y-3 text-sm leading-7 text-neutral-300">
-                <li>IAPP Certified Information Privacy Professional (CIPP/E)</li>
-                <li>IAPP Certified Information Privacy Manager (CIPM)</li>
-                <li>Azure OpenAI Service, SaaS Platforms, API Integrations</li>
-                <li>Power BI, Salesforce, Dynamics 365, Customer Usage Analytics</li>
+                <li>OneTrust platform</li>
+                <li>Azure OpenAI Service, SaaS platforms, API integrations</li>
+                <li>Salesforce, Dynamics 365</li>
+                <li>Power BI and customer usage analytics</li>
               </ul>
             </div>
           </div>
@@ -280,8 +336,9 @@ export default function Home() {
               Let’s connect
             </h2>
             <p className="mt-4 max-w-2xl text-base leading-8 text-neutral-300">
-              I’m especially interested in Customer Success opportunities focused on
-              Mid-Market and Enterprise customers across SaaS, cloud, and AI platforms.
+              I’m especially interested in technical implementation and consulting
+              roles where I help customers deploy and get value from SaaS platforms,
+              particularly in privacy, data governance, and AI.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">

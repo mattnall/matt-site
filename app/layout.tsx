@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Matt Nall | AI | Cloud | Customer Success",
-  description: "Matt Nall | AI | Cloud | Customer Success",
+  title: "Matt Nall | Technical Implementation | Privacy | Cloud & AI",
+  description:
+    "Matt Nall: privacy-certified (CIPP/E, CIPM) technical consultant with OneTrust platform and Azure cloud and AI experience.",
 };
 
 export default function RootLayout({
