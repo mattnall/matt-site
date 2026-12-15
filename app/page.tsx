@@ -1,3 +1,6 @@
+import Image from "next/image";
+import headshot from "../public/headshot.jpg";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-neutral-950 text-white">
@@ -30,6 +33,15 @@ export default function Home() {
       <section id="top" className="border-b border-white/10">
         <div className="mx-auto max-w-6xl px-6 py-24 sm:px-8 lg:px-12 lg:py-32">
           <div className="max-w-4xl">
+            <Image
+              src={headshot}
+              alt="Matt Nall"
+              width={128}
+              height={128}
+              preload
+              className="mb-10 h-24 w-24 rounded-full object-cover ring-1 ring-white/20 sm:h-32 sm:w-32"
+            />
+
             <p className="mb-6 text-sm font-medium uppercase tracking-[0.25em] text-neutral-400">
               SaaS Implementation • Privacy • Cloud & AI
             </p>
